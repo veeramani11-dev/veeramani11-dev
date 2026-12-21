@@ -98,7 +98,7 @@ veeramani = {
 
 > Actively looking for **data analytics internships** — if your team turns data into decisions, let's connect 👇
 
-🌐 **Portfolio:** https://muse.ai/s/portfolio-xtr6xoftoxzyxyt/9BH6fjO1GC2JSBpBVJ1oz95g8MN-mCtC0_DYkDaLc3E
+🌐 **Portfolio:** https://veeramani11-dev.github.io/
 
 <div align="center">
 
