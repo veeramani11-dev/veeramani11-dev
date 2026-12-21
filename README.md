@@ -98,6 +98,8 @@ veeramani = {
 
 > Actively looking for **data analytics internships** — if your team turns data into decisions, let's connect 👇
 
+🌐 **Portfolio:** https://muse.ai/s/portfolio-xtr6xoftoxzyxyt/9BH6fjO1GC2JSBpBVJ1oz95g8MN-mCtC0_DYkDaLc3E
+
 <div align="center">
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1a0533,50:0d0d0d,100:000000&height=130&section=footer)
