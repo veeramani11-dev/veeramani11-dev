@@ -8,6 +8,8 @@
 
 </div>
 
+<div align="center"><img src="./profile.jpg" width="220" alt="Veeramani M." /></div>
+
 ---
 
 ## 👾 who am i?
